@@ -24,8 +24,8 @@
   <h2>In short</h2>
   <ul>
     <li>The people you add and everything you write about them stay on your device. We never receive them.</li>
-    <li>The app sends crash reports and anonymous usage statistics, so that we can fix and improve it. You can turn both
-      off with one switch in the settings.</li>
+    <li>The app sends crash and error reports, so that we can fix it. We don't collect statistics about how you use it.
+      You can turn the reports off in the settings.</li>
     <li>There are no ads and no accounts, and we don't sell data.</li>
   </ul>
 
@@ -52,28 +52,24 @@
   </ul>
 
   <h2>What the app sends</h2>
-  <p>We use two services of Google, called Firebase Crashlytics and Google Analytics for Firebase. They receive:</p>
+  <p>We use one service of Google, called Firebase Crashlytics. It receives:</p>
   <ul>
     <li><strong>Crash and error reports:</strong> what kind of error it was, where in the app's code it happened, the
       time, the app's version, the device's model and system version, and its state, such as free memory. A report also
-      lists the usage events below that came right before it.</li>
-    <li><strong>Usage statistics:</strong> which screens and features are used, for example that a reminder was opened,
-      a call was logged, a person was added with a birthday (but not who or when), a backup failed or the full version
-      was offered or bought. Numbers of people are only sent as a rough range. Google Analytics adds when the app was
-      first opened, updated or removed, how long it was used, and the device's model, system version and language.</li>
+      lists the last steps before the error, such as the name of the screen, or that a purchase was started or a call
+      or hang-out was logged (but not with whom or when it was). These steps are only sent as part of a report.</li>
+    <li><strong>App starts:</strong> that the app was opened, with its version, the device's model and system version.
+      This tells us what share of the starts ends in a crash.</li>
     <li><strong>Random identifiers</strong> for this installation of the app. They tell us how many devices have a
       problem. They don't tell us who you are.</li>
-    <li><strong>What every connection includes,</strong> such as your IP address. Google Analytics uses it to work out
-      a rough location, such as the country or city, and doesn't store it.</li>
+    <li><strong>What every connection includes,</strong> such as your IP address.</li>
   </ul>
   <p>Names, phone numbers, notes, photos, birthdays and other things you enter are never part of this. The app doesn't
-    use your advertising ID, doesn't follow you across other apps or websites, and doesn't use your precise
-    location.</p>
-  <p><strong>Turning it off.</strong> Go to Settings in the app and turn off "Share crash reports and usage data"
+    use your advertising ID, doesn't follow you across other apps or websites, and doesn't use your location.</p>
+  <p><strong>Turning it off.</strong> Go to Settings in the app and turn off "Share crash reports"
     under "About Cnnct". Reports that haven't been sent are deleted, and nothing more is collected.</p>
   <p><strong>How long it is kept.</strong> Google keeps crash reports and their identifiers for 90 days and then starts
-    to remove them. Usage data that belongs to an installation is kept for at most 14 months. Totals that are not about
-    any single installation may be kept for longer.</p>
+    to remove them.</p>
 
   <h2>Purchases</h2>
   <p>Google Play and the App Store handle the payment for the full version. We don't receive your name, your card or
@@ -84,7 +80,7 @@
   <p>We use your email address and message only to answer you. We don't send marketing.</p>
 
   <h2>Who else can receive data</h2>
-  <p>We share data only with Google, which processes the reports and statistics above for us, and where the law requires
+  <p>We share data only with Google, which processes the reports above for us, and where the law requires
     it. Google may process data in the United States and other countries. More about this:</p>
   <ul>
     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and
@@ -100,8 +96,8 @@
     stored on your device. Device backups and files you exported stay where they are until you delete them there.</p>
 
   <h2>Your rights</h2>
-  <p>If you live in the EU, the European Economic Area or the UK: we collect the reports and statistics because we have a
-    legitimate interest in an app that works and gets better (Article 6(1)(f) GDPR). You can object at any time with the
+  <p>If you live in the EU, the European Economic Area or the UK: we collect the reports because we have a
+    legitimate interest in an app that works (Article 6(1)(f) GDPR). You can object at any time with the
     switch in the settings.</p>
   <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of the personal
     data a company has about you, to object to its use, and to complain to a data protection authority. Because we don't
